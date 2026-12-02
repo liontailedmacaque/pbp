@@ -15,17 +15,17 @@
   --type-body-compact: 1.03rem;
   --type-body-mobile: 0.98rem;
   --type-lead: 1.15rem;
-  --type-page-title: clamp(3rem, 6vw, 5.4rem);
-  --type-section-title: clamp(2.2rem, 4vw, 3.8rem);
-  --type-book-title: clamp(2.8rem, 4.5vw, 4.6rem);
-  --type-book-title-featured: clamp(2.8rem, 4.5vw, 4.8rem);
-  --type-book-title-mobile: clamp(1.75rem, 7.5vw, 2.45rem);
-  --type-hero-title: clamp(2.7rem, 4.5vw, 4.7rem);
-  --type-hero-title-mobile: clamp(2.3rem, 10vw, 3.1rem);
-  --type-book-detail-title: clamp(3rem, 5.2vw, 5.3rem);
-  --type-catalogue-title: clamp(3rem, 6vw, 5.2rem);
-  --type-content-section-title: clamp(2.5rem, 4vw, 4rem);
-  --type-message-title: clamp(3.5rem, 7vw, 6rem);
+  --type-page-title: clamp(2.05rem, 4vw, 3.5rem);
+  --type-section-title: clamp(1.65rem, 3vw, 2.65rem);
+  --type-book-title: clamp(2rem, 3.4vw, 3.2rem);
+  --type-book-title-featured: clamp(2rem, 3.4vw, 3.2rem);
+  --type-book-title-mobile: clamp(1.6rem, 6.5vw, 2.1rem);
+  --type-hero-title: clamp(2.15rem, 3.8vw, 3.6rem);
+  --type-hero-title-mobile: clamp(1.9rem, 7.2vw, 2.65rem);
+  --type-book-detail-title: clamp(1.6rem, 7.7cqi, 3.2rem);
+  --type-catalogue-title: clamp(2.15rem, 4vw, 3.5rem);
+  --type-content-section-title: clamp(1.75rem, 3vw, 2.75rem);
+  --type-message-title: clamp(2.4rem, 5vw, 4rem);
   --type-serif-lead: clamp(1.4rem, 2.4vw, 1.95rem);
   --type-quote: clamp(1.1rem, 2vw, 1.4rem);
   --type-kicker: 0.76rem;
@@ -386,11 +386,11 @@ h2 {
   }
 
   .home-hero .page-title {
-  font-size: 2.3rem;
+  font-size: 1.9rem;
   }
 
   .featured-book-copy .book-listing__title {
-  font-size: 1.75rem;
+  font-size: 1.6rem;
   }
 }
 
@@ -816,13 +816,16 @@ h2 {
 }
 
 .book-detail__copy {
+  container-type: inline-size;
   max-width: 640px;
 }
 
 .book-detail__title {
   margin: 0;
+  font-size: var(--type-book-title);
   font-size: var(--type-book-detail-title);
-  line-height: 1;
+  line-height: 1.12;
+  overflow-wrap: normal;
 }
 
 .book-cover--featured {
@@ -885,10 +888,6 @@ h2 {
   .page--book-detail {
   width: calc(100% - 30px);
   padding-block: 60px 85px;
-  }
-
-  .book-detail__title {
-  font-size: var(--type-book-title-mobile);
   }
 
   .button-group--book-detail {
@@ -1014,3 +1013,4 @@ a:not([class]):not(.site-nav a):not(.site-footer a):hover {
 .site-footer a:hover {
   color: var(--yellow);
 }
+
