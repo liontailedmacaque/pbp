@@ -6,6 +6,19 @@
   <title>{{ page.title | escape }}</title>
   <meta name="description" content="{{ page.description | escape }}">
 
+  <meta property="og:site_name" content="Playful Bible Press">
+
+  {% if page.url == "/" or page.url == "/index.html" %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Playful Bible Press",
+      "url": "https://playfulbible.com/"
+    }
+    </script>
+  {% endif %}
+
   {% include favicons.html %}
 
   <!-- All site fonts are imported by the shared stylesheet. -->
@@ -22,4 +35,3 @@
   {% include footer.html %}
 </body>
 </html>
-
